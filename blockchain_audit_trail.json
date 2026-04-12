@@ -1,0 +1,47 @@
+[
+  {
+    "test_num": 1,
+    "record_id": "N/A",
+    "decision": "APPROVED",
+    "confidence": 100.0,
+    "verified": true,
+    "tx_hash": "6662d7ae6027292cb392010da3f961cac507ece2514535b8f4719dceb75c7db6",
+    "timestamp": "2026-04-09T17:06:30.097986"
+  },
+  {
+    "test_num": 2,
+    "record_id": "N/A",
+    "decision": "REJECTED",
+    "confidence": 79.35714285714286,
+    "verified": true,
+    "tx_hash": "c4a90f9b1d6993d71afb64602739f17d6bfe633145aa1cfddeca1bfdcd91bd3f",
+    "timestamp": "2026-04-09T17:06:33.754734"
+  },
+  {
+    "test_num": 3,
+    "record_id": "N/A",
+    "decision": "APPROVED",
+    "confidence": 99.55,
+    "verified": true,
+    "tx_hash": "11bc9792a58ed8971e3af7ec4b9424077e71bbef3ff64840f056b69cbb62276d",
+    "timestamp": "2026-04-09T17:06:37.378666"
+  },
+  {
+    "test_num": 4,
+    "record_id": "N/A",
+    "decision": "APPROVED",
+    "confidence": 97.2904761904762,
+    "verified": true,
+    "tx_hash": "657dfbada62b7ab83a002dd5f6944cd1bced9642d6535cf0e713bdd9a71e25ab",
+    "timestamp": "2026-04-09T17:06:40.898105"
+  },
+  {
+    "test_num": 5,
+    "record_id": "N/A",
+    "decision": "REJECTED",
+    "confidence": 54.721031746031734,
+    "verified": true,
+    "tx_hash": "33a400b19032ef9d09dcd720daaeca832ab0197098337c230bb61ae2366ae2cb",
+    "timestamp": "2026-04-09T17:06:44.275082"
+  }
+]

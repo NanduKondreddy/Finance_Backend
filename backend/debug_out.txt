@@ -1,0 +1,39 @@
+﻿[INFO] Initializing components...
+[INFO] Model loaded from models/trained_model.pkl
+[INFO] Generating synthetic dataset...
+[INFO] Training Random Forest model...
+
+[INFO] Model Training Results:
+Train Accuracy: 0.9900
+Test Accuracy: 0.9550
+ROC-AUC Score: 0.9811
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       1.00      0.10      0.18        10
+         1.0       0.95      1.00      0.98       190
+
+    accuracy                           0.95       200
+   macro avg       0.98      0.55      0.58       200
+weighted avg       0.96      0.95      0.94       200
+
+[INFO] Model saved to models/trained_model.pkl
+[INFO] ML Model loaded and trained
+[INFO] Initializing SHAP background data...
+[INFO] SHAP Explainer initialized
+[INFO] SHAP Explainer initialized
+[INFO] Loaded contract config from C:\Users\knkre\OneDrive\Desktop\Micro\blockchain-xai-loan\smart_contracts\deployment-info.json
+[INFO] Connected to Ethereum: 1337
+[INFO] Account: 0xA33Bf64013003B10B2c7D4971fAF14a16b22E01b
+[WARNING] Private key account has 0 balance on this network; falling back to unlocked account
+[INFO] Using unlocked local account: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+[INFO] Contract initialized: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+[INFO] Blockchain Handler initialized
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.33:5000
+Press CTRL+C to quit

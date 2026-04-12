@@ -1,0 +1,452 @@
+/* Global Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.header-content h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.header-content p {
+    margin: 0.5rem 0 0 0;
+    opacity: 0.9;
+}
+
+.health-status {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.status {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.status.healthy {
+    background-color: rgba(76, 175, 80, 0.3);
+    color: #4CAF50;
+}
+
+.status.unhealthy {
+    background-color: rgba(244, 67, 54, 0.3);
+    color: #f44336;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-bottom: 2px solid #667eea;
+    gap: 0;
+}
+
+.navbar button {
+    flex: 1;
+    padding: 1rem;
+    border: none;
+    background-color: white;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+.navbar button:hover {
+    background-color: #f0f0f0;
+}
+
+.navbar button.active {
+    border-bottom-color: #667eea;
+    color: #667eea;
+    font-weight: bold;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.tab-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Form Styles */
+.form-container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+    margin-top: 0;
+    color: #667eea;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input {
+    padding: 0.75rem;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+form button {
+    padding: 1rem;
+    background-color: #667eea;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover:not(:disabled) {
+    background-color: #764ba2;
+}
+
+form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Result Display */
+.result-container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.result-container h2 {
+    margin-top: 0;
+    color: #667eea;
+}
+
+.decision-card {
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.decision-status h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.decision-status .probability {
+    margin: 0.5rem 0 0 0;
+    font-size: 1.1rem;
+    color: #666;
+}
+
+/* Explanations */
+.explanations-section {
+    margin-bottom: 2rem;
+}
+
+.explanations-section h3 {
+    color: #667eea;
+    margin-top: 0;
+}
+
+.base-value {
+    background-color: #f0f0f0;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+.features-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.feature-item {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    padding: 0.75rem;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+}
+
+.feature-name {
+    min-width: 150px;
+    font-weight: bold;
+}
+
+.shap-bar {
+    flex: 1;
+    height: 30px;
+    background-color: #eee;
+    border-radius: 3px;
+    overflow: hidden;
+    position: relative;
+}
+
+.bar {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: width 0.3s;
+}
+
+.bar.positive {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.bar.negative {
+    background-color: #f44336;
+    color: white;
+    margin-left: auto;
+}
+
+.shap-value {
+    min-width: 80px;
+    text-align: right;
+    font-weight: bold;
+    color: #667eea;
+}
+
+/* Blockchain Section */
+.blockchain-section {
+    background-color: #f0f7ff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+}
+
+.blockchain-section h3 {
+    margin-top: 0;
+    color: #667eea;
+}
+
+.blockchain-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.blockchain-info p {
+    margin: 0;
+}
+
+.blockchain-info code {
+    background-color: white;
+    padding: 0.25rem 0.5rem;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    color: #d63384;
+}
+
+/* Audit Trail */
+.audit-trail-container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.audit-trail-container h2 {
+    margin-top: 0;
+    color: #667eea;
+}
+
+.audit-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.audit-table thead {
+    background-color: #f0f0f0;
+}
+
+.audit-table th,
+.audit-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.audit-table th {
+    font-weight: bold;
+    color: #667eea;
+}
+
+.audit-table tr:hover {
+    background-color: #f9f9f9;
+}
+
+.badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.badge.approved {
+    background-color: rgba(76, 175, 80, 0.2);
+    color: #4CAF50;
+}
+
+.badge.rejected {
+    background-color: rgba(244, 67, 54, 0.2);
+    color: #f44336;
+}
+
+.btn-verify {
+    padding: 0.5rem 1rem;
+    background-color: #667eea;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-verify:hover {
+    background-color: #764ba2;
+}
+
+/* About Tab */
+.about {
+    background-color: white;
+}
+
+.about h2 {
+    color: #667eea;
+}
+
+.about h3 {
+    color: #764ba2;
+    margin-top: 1.5rem;
+}
+
+.about ul {
+    list-style-position: inside;
+    line-height: 1.8;
+}
+
+/* Footer */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: auto;
+}
+
+/* Error Messages */
+.error {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    border-left: 4px solid #f44336;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .header-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar button {
+        text-align: center;
+    }
+
+    .main-content {
+        padding: 1rem;
+    }
+
+    .tab-content {
+        gap: 1rem;
+    }
+
+    .form-container,
+    .result-container,
+    .audit-trail-container {
+        padding: 1rem;
+    }
+
+    .feature-item {
+        flex-direction: column;
+    }
+
+    .audit-table {
+        font-size: 0.85rem;
+    }
+
+    .audit-table th,
+    .audit-table td {
+        padding: 0.5rem;
+    }
+}
